@@ -135,7 +135,7 @@
      "area": "101 Melody Ln (Marina Square), Fort Pierce 34950 (Fort Pierce, about 20 min north of central PSL)",
      "why": "The market's site lists farm-fresh produce, meats, cheeses, seafood, baked goods, honey, flowers, plants and herbs.",
      "cost": "Admission not stated on the market's site",
-     "hours": "Every Saturday, rain or shine: Oct-May 8 a.m.-1 p.m.; Jun-Sep 8 a.m.-noon",
+     "hours": "Every Saturday, rain or shine: Oct-May 8 a.m.-1 p.m.; Jun-Sep 8 a.m.-noon (Visit St. Lucie's December calendar lists Dec 5 and 12 as 8 a.m.-noon; the market's own site blocked our check)",
      "source": "https://fortpiercefarmersmarket.com/",
      "checked": "2026-11-27"
     },
@@ -433,7 +433,7 @@
   {
    "slug": "healthy-holiday-season-2026",
    "title": "Holiday lights and a healthy holiday season in Port St. Lucie (Nov-Dec 2026)",
-   "intro": "Coming up in Port St. Lucie: the city's free PSLinLights walk-through (Nov 27 to Dec 31) and the free Festival of Lights on Dec 5. The Thanksgiving 5Ks were held Nov 26 and the Centennial Athletics December Dash 5K is now postponed to 2027, so none are listed. Dates below come from official event pages re-read on 2026-12-03; times and prices can change.",
+   "intro": "Coming up in Port St. Lucie: the city's free PSLinLights walk-through (Nov 27 to Dec 31) and the free Festival of Lights on Dec 5. The Thanksgiving 5Ks were held Nov 26 and the Centennial Athletics December Dash 5K is now postponed to 2027, so none are listed. Dates below come from official event pages re-read on 2026-12-04; times and prices can change.",
    "faq": [
     {
      "q": "Is there a free holiday-lights walk in Port St. Lucie?",
@@ -441,7 +441,7 @@
     },
     {
      "q": "Are there sensory-friendly times?",
-     "a": "The City lists sensory-friendly days at The Port District on Thursday and Friday, Dec. 3-4, from 5 p.m. to dusk, with lights turned on earlier. Winter Wonderland has a sensory-friendly period from 5 to 6 p.m. with music off; the page gives no specific dates for it."
+     "a": "The City lists a sensory-friendly period at the Community Center's Winter Wonderland from 5 to 6 p.m. with music off; the page gives no specific dates for it. The Port District's sensory-friendly lights days (Dec. 3-4) have ended."
     },
     {
      "q": "Are there outdoor fitness classes in the cooler months?",
@@ -457,11 +457,11 @@
      "name": "PSLinLights at The Port District",
      "type": "Free holiday-lights walk-through (outdoors)",
      "area": "The Port District, 2454 SE Westmoreland Blvd, Port St. Lucie 34952",
-     "why": "City page lists a free walk-through display; the city also lists a second walk-through, Winter Wonderland, at the Community Center, 2195 SE Airoso Blvd. A gentle evening walk, not a fitness event. Sensory-friendly days at The Port District Thu-Fri Dec 3-4, 5 p.m. to dusk; Winter Wonderland has a sensory-friendly period, 5-6 p.m. with music off (the page lists no dates for it), per the city.",
+     "why": "City page lists a free walk-through display; the city also lists a second walk-through, Winter Wonderland, at the Community Center, 2195 SE Airoso Blvd. A gentle evening walk, not a fitness event. Winter Wonderland has a sensory-friendly period, 5-6 p.m. with music off (the page lists no dates for it), per the city.",
      "cost": "Free admission; Pioneer Express train ride $5 for kids and parents",
      "hours": "Nov 27 to Dec 31, 2026, dusk to 9 p.m. (City of Port St. Lucie)",
      "source": "https://www.cityofpsl.com/PSLinLights",
-     "checked": "2026-12-03"
+     "checked": "2026-12-04"
     },
     {
      "name": "Festival of Lights",
@@ -471,7 +471,17 @@
      "cost": "Free admission per the City's PSLinLights page, which asks guests to bring a new, unwrapped toy for Toys for Tots (the Visit St. Lucie listing does not state a price; rides, food and vendors are not confirmed free)",
      "hours": "Sat Dec 5, 2026, 2-10 p.m.",
      "source": "https://visitstlucie.com/event/festival-of-lights-2/",
-     "checked": "2026-12-03"
+     "checked": "2026-12-04"
+    },
+    {
+     "name": "EngagePSL at PSLinLights (Botanical Gardens)",
+     "type": "Free evening holiday-lights event (outdoors)",
+     "area": "Port St. Lucie Botanical Gardens, 2410 SE Westmoreland Blvd, Port St. Lucie 34952",
+     "why": "The City lists this as a free evening at the Botanical Gardens, with movie donations accepted. A gentle evening outing among the gardens, not a fitness event.",
+     "cost": "Free; movie donations accepted",
+     "hours": "Fri Dec 11, 2026, 5-9 p.m. (City of Port St. Lucie)",
+     "source": "https://www.cityofpsl.com/PSLinLights",
+     "checked": "2026-12-04"
     },
     {
      "name": "City Fitness Parks Pass: outdoor season",
