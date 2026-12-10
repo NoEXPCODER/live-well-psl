@@ -137,7 +137,7 @@
      "cost": "Admission not stated on the market's site",
      "hours": "Every Saturday, rain or shine: Oct-May 8 a.m.-1 p.m.; Jun-Sep 8 a.m.-noon (Visit St. Lucie's December calendar lists Dec 5 and 12 as 8 a.m.-noon; the market's own site blocked our check)",
      "source": "https://fortpiercefarmersmarket.com/",
-     "checked": "2026-11-27"
+     "checked": "2026-12-10"
     },
     {
      "name": "Tradition Neighborhood Market",
@@ -433,11 +433,11 @@
   {
    "slug": "healthy-holiday-season-2026",
    "title": "Holiday lights and a healthy holiday season in Port St. Lucie (Nov-Dec 2026)",
-   "intro": "Coming up in Port St. Lucie: the city's free PSLinLights walk-through (Nov 27 to Dec 31) and the free Festival of Lights on Dec 5. The Thanksgiving 5Ks were held Nov 26 and the Centennial Athletics December Dash 5K is now postponed to 2027, so none are listed. Dates below come from official event pages re-read on 2026-12-04; times and prices can change.",
+   "intro": "Coming up in Port St. Lucie: the city's free PSLinLights walk-through (through Dec 31) plus free evenings at the Botanical Gardens (Dec 11) and The Port District (Dec 18). The Dec 5 Festival of Lights and the Thanksgiving 5Ks have passed, and the Centennial Athletics December Dash 5K is postponed to 2027, so none are listed. Dates below come from official event pages re-read on 2026-12-10; times and prices can change.",
    "faq": [
     {
      "q": "Is there a free holiday-lights walk in Port St. Lucie?",
-     "a": "Yes. The City's PSLinLights page lists a free walk-through at The Port District (2454 SE Westmoreland Blvd.) and a free Winter Wonderland at the Community Center (2195 SE Airoso Blvd.), both Nov. 27 to Dec. 31, dusk to 9 p.m. Train rides for kids and parents at The Port District are $5 per the city."
+     "a": "Yes. The City's PSLinLights page lists a free walk-through at The Port District (2454 SE Westmoreland Blvd.) and a free Winter Wonderland at the Community Center (2195 SE Airoso Blvd.), both Nov. 27 to Dec. 31, dusk to 9 p.m. Train rides for kids and parents at The Port District are $5 per the city. Free evenings during PSLinLights: EngagePSL at the Botanical Gardens, Dec. 11, 5-9 p.m. (movie donations accepted), and Noche Buena at The Port District, Dec. 18, 5-9 p.m."
     },
     {
      "q": "Are there sensory-friendly times?",
@@ -461,17 +461,7 @@
      "cost": "Free admission; Pioneer Express train ride $5 for kids and parents",
      "hours": "Nov 27 to Dec 31, 2026, dusk to 9 p.m. (City of Port St. Lucie)",
      "source": "https://www.cityofpsl.com/PSLinLights",
-     "checked": "2026-12-04"
-    },
-    {
-     "name": "Festival of Lights",
-     "type": "City holiday festival (walkable, outdoors)",
-     "area": "MIDFLORIDA Credit Union Event Center, 9221 SE Event Center Pl, Port St. Lucie 34952",
-     "why": "Visit St. Lucie lists a midway carnival, vendors and food trucks leading into the Parade of Lights, tree lighting and fireworks. It is not a fitness event. The City also lists a Publix Warm Winter Wonderland snow experience at the same venue on Dec 5, 7-10 p.m.",
-     "cost": "Free admission per the City's PSLinLights page, which asks guests to bring a new, unwrapped toy for Toys for Tots (the Visit St. Lucie listing does not state a price; rides, food and vendors are not confirmed free)",
-     "hours": "Sat Dec 5, 2026, 2-10 p.m.",
-     "source": "https://visitstlucie.com/event/festival-of-lights-2/",
-     "checked": "2026-12-04"
+     "checked": "2026-12-10"
     },
     {
      "name": "EngagePSL at PSLinLights (Botanical Gardens)",
@@ -481,7 +471,17 @@
      "cost": "Free; movie donations accepted",
      "hours": "Fri Dec 11, 2026, 5-9 p.m. (City of Port St. Lucie)",
      "source": "https://www.cityofpsl.com/PSLinLights",
-     "checked": "2026-12-04"
+     "checked": "2026-12-10"
+    },
+    {
+     "name": "Noche Buena at The Port District",
+     "type": "Free evening holiday event (outdoors)",
+     "area": "The Port District, 2454 SE Westmoreland Blvd, Port St. Lucie 34952",
+     "why": "The City lists this free evening at The Port District, sponsored by Florida Blue, during PSLinLights. A gentle evening outing, not a fitness event.",
+     "cost": "Free",
+     "hours": "Fri Dec 18, 2026, 5-9 p.m. (City of Port St. Lucie)",
+     "source": "https://www.cityofpsl.com/PSLinLights",
+     "checked": "2026-12-10"
     },
     {
      "name": "City Fitness Parks Pass: outdoor season",
