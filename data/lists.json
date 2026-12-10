@@ -117,7 +117,7 @@
     },
     {
      "q": "Is there a Saturday farmers market near Port St. Lucie?",
-     "a": "The Downtown Fort Pierce Farmers Market runs every Saturday, rain or shine, 8 a.m. to 1 p.m. from October through May and 8 a.m. to noon from June through September, at 101 Melody Lane (Marina Square)."
+     "a": "The Downtown Fort Pierce Farmers Market runs every Saturday, rain or shine, 8 a.m. to 1 p.m. from October through May and 8 a.m. to noon from June through September, at 101 Melody Lane (Marina Square), per the market's site. Visit St. Lucie's calendar lists Dec 12 as 8 a.m. to noon, so go early."
     },
     {
      "q": "Are the vendors at these markets organic?",
@@ -348,7 +348,7 @@
      "why": "Site says it serves poke bowls, handcrafted juices and smoothies, and its ordering site tags gluten-free and vegan dishes.",
      "cost": "See ordering page for prices",
      "hours": "Mon-Fri 8 a.m.-6 p.m.; closed Sat and Sun (shop's contact page)",
-     "source": "https://webehealthyfl.com/",
+     "source": "https://webehealthyfl.com/contact.php",
      "checked": "2026-12-10"
     }
    ],
@@ -391,10 +391,10 @@
      "name": "Natural Spa & Massage",
      "type": "Massage and skin-care spa",
      "area": "10513 SW Meeting St, Suite 103, Port St. Lucie 34987 (Tradition area)",
-     "why": "Spa's site lists massages with posted prices, facials and body scrubs, and a request-an-appointment form. The site pages we read show no street address or hours, so call before you go.",
+     "why": "Spa's site lists massages with posted prices, facials and body scrubs, and a request-an-appointment form. Its contact page lists the address and daily hours.",
      "cost": "$$ (Signature massage 30 min $60, 1 hour $80 per spa site)",
-     "hours": "Not stated on the pages we read; call (772) 800-6208",
-     "source": "https://www.naturalspamassages.com/",
+     "hours": "Mon-Sun 9 a.m.-9 p.m. (spa's contact page); call (772) 800-6208",
+     "source": "https://www.naturalspamassages.com/contact",
      "checked": "2026-12-10"
     },
     {
@@ -433,7 +433,7 @@
   {
    "slug": "healthy-holiday-season-2026",
    "title": "Holiday lights and a healthy holiday season in Port St. Lucie (Nov-Dec 2026)",
-   "intro": "Coming up in Port St. Lucie: the city's free PSLinLights walk-through (through Dec 31) plus free evenings at the Botanical Gardens (Dec 11) and The Port District (Dec 18). The Dec 5 Festival of Lights and the Thanksgiving 5Ks have passed, and the Centennial Athletics December Dash 5K is postponed to 2027, so none are listed. Dates below come from official event pages re-read on 2026-12-10; times and prices can change.",
+   "intro": "Coming up in Port St. Lucie: the city's free PSLinLights walk-through (through Dec 31) plus free evenings at the Botanical Gardens (Dec 11) and The Port District (Dec 18). Nearby in Fort Pierce there is a free 5K run/walk on Dec 12. The Centennial Athletics December Dash 5K is postponed to 2027, so it is not listed. Dates below come from official event pages re-read on 2026-12-10; times and prices can change.",
    "faq": [
     {
      "q": "Is there a free holiday-lights walk in Port St. Lucie?",
@@ -449,7 +449,7 @@
     },
     {
      "q": "Is there a 5K in Port St. Lucie this December?",
-     "a": "The Centennial Athletics December Dash, which we listed for Dec 12, 2026, now says on its RunSignup page that it is postponed until 2027 (new date shown: Dec 11, 2027). We removed it and have no other December 5K with a date on an official page right now."
+     "a": "The Centennial Athletics December Dash, which we listed for Dec 12, 2026, now says on its RunSignup page that it is postponed until 2027 (new date shown: Dec 11, 2027). We removed it. Nearby, Visit St. Lucie lists a free, all-ages 5K run/walk at Christmas on Moore's Creek in Fort Pierce on Sat Dec 12, 2026: check-in 7:30 a.m., start 8:15 a.m."
     }
    ],
    "entries": [
@@ -471,6 +471,16 @@
      "cost": "Free; movie donations accepted",
      "hours": "Fri Dec 11, 2026, 5-9 p.m. (City of Port St. Lucie)",
      "source": "https://www.cityofpsl.com/PSLinLights",
+     "checked": "2026-12-10"
+    },
+    {
+     "name": "Christmas on Moore's Creek 5K run/walk",
+     "type": "Free 5K run/walk (outdoors)",
+     "area": "Moore's Creek Linear Park, 434 N 7th St, Fort Pierce (Fort Pierce, outside Port St. Lucie)",
+     "why": "Visit St. Lucie lists a free, all-ages 5K run/walk hosted by Lincoln Park Main Street, followed by a toy giveaway and wellness fair at 434 N 8th St, 10 a.m.-3 p.m.",
+     "cost": "Free",
+     "hours": "Sat Dec 12, 2026: check-in 7:30 a.m., start 8:15 a.m. (Visit St. Lucie)",
+     "source": "https://visitstlucie.com/event/christmas-on-moores-creek/",
      "checked": "2026-12-10"
     },
     {
