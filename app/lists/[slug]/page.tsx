@@ -46,7 +46,7 @@ export default async function ListPage({ params }: { params: Promise<{ slug: str
       </div>
       <ListView slug={l.slug} entries={l.entries} />
       {l.slug === "healthy-holiday-season-2026" && (
-        <p className="ours">Post-race pedicure? Our salon, <a href="https://gsalonspapsl.com/?src=livewell-5k" rel="noopener">G Salon &amp; Spa</a>, offers a Classic Pedicure from $35 (Tue–Sat 9:30 a.m.–7 p.m., Sun 11 a.m.–5 p.m., closed Mon). This is our own salon, not an independent pick.</p>
+        <p className="ours">Want a pedicure after a holiday walk? Our salon, <a href="https://gsalonspapsl.com/?src=livewell-5k" rel="noopener">G Salon &amp; Spa</a>, offers a Classic Pedicure from $35 (Tue–Sat 9:30 a.m.–7 p.m., Sun 11 a.m.–5 p.m., closed Mon). This is our own salon, not an independent pick.</p>
       )}
       <Newsletter />
       <h2 className="sec">Questions</h2>

@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import { ORDERED, TEASERS, fmtDate, latestChecked } from "@/lib/data";
 
-export const metadata: Metadata = { title: "All lists", description: "Every Live Well PSL list: 5Ks, parks, farmers markets, fitness, self-care and lighter eats in Port St. Lucie.", alternates: { canonical: "/lists" } };
+export const metadata: Metadata = { title: "All lists", description: "Every Live Well PSL list: holiday lights, parks, farmers markets, fitness, self-care and lighter eats in Port St. Lucie.", alternates: { canonical: "/lists" } };
 
 export default function Lists() {
   return (

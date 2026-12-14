@@ -9,7 +9,7 @@ const body = Barlow({ subsets: ["latin"], weight: ["400", "500", "600"], variabl
 export const metadata: Metadata = {
   metadataBase: new URL(SITE),
   title: { default: "Live Well PSL: checked guides to healthy living in Port St. Lucie", template: "%s | Live Well PSL" },
-  description: "Curated, checked and free of paid placements. Parks, 5Ks, markets, fitness and self-care in Port St. Lucie, each with an official source and a checked-on date.",
+  description: "Curated, checked and free of paid placements. Parks, holiday lights, markets, fitness and self-care in Port St. Lucie, each with an official source and a checked-on date.",
   openGraph: { siteName: "Live Well PSL", type: "website", title: "Live Well PSL: checked guides to healthy living in Port St. Lucie" },
   twitter: { card: "summary_large_image" },
 };
