@@ -81,7 +81,7 @@
      "cost": "Suggested donation: adults $5, students and children 12 and under $2; members and active military with ID free",
      "hours": "Tue-Sat 10 a.m.-4 p.m., Sun noon-4 p.m.; closed Mondays and major holidays (older site pages show different hours, so call (772) 337-1959 to confirm)",
      "source": "https://www.pslbg.org/",
-     "checked": "2026-12-03"
+     "checked": "2026-12-17"
     },
     {
      "name": "Woodland Trails Park & Dog Park",
@@ -109,15 +109,15 @@
   {
    "slug": "farmers-markets-fresh-local-food",
    "title": "Farmers markets and fresh, local food near Port St. Lucie",
-   "intro": "Port St. Lucie's regular Saturday and Sunday markets are in Fort Pierce, Tradition and the MIDFLORIDA Event Center. Market schedules change by season, so each entry below says only what its official or tourism page states.",
+   "intro": "Our markets list covers Fort Pierce on Saturdays and a Sunday market at Tradition Square. Market schedules change by season, so each entry below says only what its official or tourism page states.",
    "faq": [
     {
      "q": "Is there a farmers market in Port St. Lucie on Sunday?",
-     "a": "Yes. Visit St. Lucie's calendar lists the Tradition neighborhood market at Tradition Square on Sundays Dec 13, 20 and 27, 2026, 9 a.m. to 2 p.m. It also lists a Port St. Lucie Green Market at the MIDFLORIDA Event Center on Dec 13, but its two listings disagree on the hours (9 a.m.-2 p.m. and noon-6 p.m.), so call the venue at (772) 807-4488 before you go."
+     "a": "Yes. Visit St. Lucie's calendar lists the Tradition neighborhood market at Tradition Square on Sundays Dec 20 and 27, 2026, 9 a.m. to 2 p.m. It also lists a Port St. Lucie Green Market at the MIDFLORIDA Event Center on the same Sundays, 9 a.m. to 2 p.m., but the market's own site (pslgreenmarkets.com) says Saturdays 9 a.m. to 2 p.m. at Sidonia Street, so we have not listed it; call (772) 807-4488 or the market at (772) 275-2227 before you go."
     },
     {
      "q": "Is there a Saturday farmers market near Port St. Lucie?",
-     "a": "The Downtown Fort Pierce Farmers Market runs every Saturday, rain or shine, 8 a.m. to 1 p.m. from October through May and 8 a.m. to noon from June through September, at 101 Melody Lane (Marina Square), per the market's site. Visit St. Lucie's calendar lists Dec 12 as 8 a.m. to noon, so go early."
+     "a": "The Downtown Fort Pierce Farmers Market runs every Saturday, rain or shine, 8 a.m. to 1 p.m. from October through May and 8 a.m. to noon from June through September, at 101 Melody Lane (Marina Square), per the market's site. Visit St. Lucie's calendar lists Dec 19 and 26 as 8 a.m. to noon, so go early."
     },
     {
      "q": "Are the vendors at these markets organic?",
@@ -135,9 +135,9 @@
      "area": "101 Melody Ln (Marina Square), Fort Pierce 34950 (Fort Pierce, about 20 min north of central PSL)",
      "why": "The market's site lists farm-fresh produce, meats, cheeses, seafood, baked goods, honey, flowers, plants and herbs.",
      "cost": "Admission not stated on the market's site",
-     "hours": "Every Saturday, rain or shine: Oct-May 8 a.m.-1 p.m.; Jun-Sep 8 a.m.-noon (market's site; Visit St. Lucie's calendar lists Dec 12 as 8 a.m.-noon, so go early)",
+     "hours": "Every Saturday, rain or shine: Oct-May 8 a.m.-1 p.m.; Jun-Sep 8 a.m.-noon (market's site; Visit St. Lucie's calendar lists Dec 19 and 26 as 8 a.m.-noon, so go early)",
      "source": "https://fortpiercefarmersmarket.com/",
-     "checked": "2026-12-10"
+     "checked": "2026-12-17"
     },
     {
      "name": "Tradition Neighborhood Market",
@@ -145,9 +145,9 @@
      "area": "Tradition Square, SW Meeting St, Port St. Lucie 34987 (Tradition, west PSL)",
      "why": "Visit St. Lucie's market guide describes a Sunday market with fresh produce and handcrafted goods, and its calendar lists dates and hours.",
      "cost": "Not stated by Visit St. Lucie",
-     "hours": "Sundays; Visit St. Lucie's calendar lists Dec 13, 20 and 27, 2026, 9 a.m.-2 p.m. (organizer page: facebook.com/pslmarket)",
-     "source": "https://visitstlucie.com/event/neighborhood-farmers-market-at-tradition-square/2026-12-13/",
-     "checked": "2026-12-10"
+     "hours": "Sundays; Visit St. Lucie's calendar lists Dec 20 and 27, 2026, 9 a.m.-2 p.m. (organizer page: facebook.com/pslmarket)",
+     "source": "https://visitstlucie.com/event/neighborhood-farmers-market-at-tradition-square/2026-12-20/",
+     "checked": "2026-12-17"
     },
     {
      "name": "Wednesday Green Market",
@@ -401,11 +401,11 @@
      "name": "Down to Earth Yoga",
      "type": "Yoga studio",
      "area": "1621 SE Port St. Lucie Blvd, Port St. Lucie 34952 (central PSL)",
-     "why": "Studio posts a live weekly schedule with gentle, yin and tai chi classes and a published pricing page.",
+     "why": "Studio posts a live weekly schedule (gentle, vinyasa, yin and sound-bath classes this week) and a pricing page; the page text did not show prices when read.",
      "cost": "See studio's pricing page",
-     "hours": "Class times vary; weekly schedule on the studio's site",
+     "hours": "Class times vary; live weekly schedule on the studio's site (the week of Dec 17-23 lists morning and evening classes, Mon-Sun)",
      "source": "https://dte-yoga.com/schedule-and-pricing/",
-     "checked": "2026-10-27"
+     "checked": "2026-12-17"
     },
     {
      "name": "G Salon & Spa (our salon)",
@@ -433,11 +433,11 @@
   {
    "slug": "healthy-holiday-season-2026",
    "title": "Holiday lights and a healthy holiday season in Port St. Lucie (Nov-Dec 2026)",
-   "intro": "Coming up in Port St. Lucie: the city's free PSLinLights walk-through (through Dec 31) plus free evenings at the Botanical Gardens (Dec 11) and The Port District (Dec 18). Nearby in Fort Pierce there is a free 5K run/walk on Dec 12. The Centennial Athletics December Dash 5K is postponed to 2027, so it is not listed. Dates below come from official event pages re-read on 2026-12-10; times and prices can change.",
+   "intro": "Coming up in Port St. Lucie: the city's free PSLinLights walk-through (through Dec 31), free Noche Buena at The Port District (Dec 18) and free live music at the Botanical Gardens (Dec 19). The Centennial Athletics December Dash 5K is postponed to 2027, so it is not listed. Dates below come from official event pages re-read on 2026-12-17; times and prices can change.",
    "faq": [
     {
      "q": "Is there a free holiday-lights walk in Port St. Lucie?",
-     "a": "Yes. The City's PSLinLights page lists a free walk-through at The Port District (2454 SE Westmoreland Blvd.) and a free Winter Wonderland at the Community Center (2195 SE Airoso Blvd.), both Nov. 27 to Dec. 31, dusk to 9 p.m. Train rides for kids and parents at The Port District are $5 per the city. Free evenings during PSLinLights: EngagePSL at the Botanical Gardens, Dec. 11, 5-9 p.m. (movie donations accepted), and Noche Buena at The Port District, Dec. 18, 5-9 p.m."
+     "a": "Yes. The City's PSLinLights page lists a free walk-through at The Port District (2454 SE Westmoreland Blvd.) and a free Winter Wonderland at the Community Center (2195 SE Airoso Blvd.), both Nov. 27 to Dec. 31, dusk to 9 p.m. Train rides for kids and parents at The Port District are $5 per the city. Free evenings during PSLinLights: Noche Buena at The Port District, Dec. 18, 5-9 p.m., and live music by Voices of Valencia at the Botanical Gardens, Dec. 19, 6-8 p.m. (donations accepted)."
     },
     {
      "q": "Are there sensory-friendly times?",
@@ -449,7 +449,7 @@
     },
     {
      "q": "Is there a 5K in Port St. Lucie this December?",
-     "a": "The Centennial Athletics December Dash, which we listed for Dec 12, 2026, now says on its RunSignup page that it is postponed until 2027 (new date shown: Dec 11, 2027). We removed it. Nearby, Visit St. Lucie lists a free, all-ages 5K run/walk at Christmas on Moore's Creek in Fort Pierce on Sat Dec 12, 2026: check-in 7:30 a.m., start 8:15 a.m."
+     "a": "The Centennial Athletics December Dash, which we listed for Dec 12, 2026, is postponed until 2027 per its RunSignup page (new date shown: Dec 11, 2027), so we removed it. The Fort Pierce Christmas on Moore's Creek 5K run/walk took place Dec 12 and is no longer listed. We have no confirmed 5K for the rest of December; check RunSignup before you plan one."
     }
    ],
    "entries": [
@@ -461,27 +461,7 @@
      "cost": "Free admission; Pioneer Express train ride $5 for kids and parents",
      "hours": "Nov 27 to Dec 31, 2026, dusk to 9 p.m. (City of Port St. Lucie)",
      "source": "https://www.cityofpsl.com/PSLinLights",
-     "checked": "2026-12-10"
-    },
-    {
-     "name": "EngagePSL at PSLinLights (Botanical Gardens)",
-     "type": "Free evening holiday-lights event (outdoors)",
-     "area": "Port St. Lucie Botanical Gardens, 2410 SE Westmoreland Blvd, Port St. Lucie 34952",
-     "why": "The City lists this as a free evening at the Botanical Gardens, with movie donations accepted. A gentle evening outing among the gardens, not a fitness event.",
-     "cost": "Free; movie donations accepted",
-     "hours": "Fri Dec 11, 2026, 5-9 p.m. (City of Port St. Lucie)",
-     "source": "https://www.cityofpsl.com/PSLinLights",
-     "checked": "2026-12-10"
-    },
-    {
-     "name": "Christmas on Moore's Creek 5K run/walk",
-     "type": "Free 5K run/walk (outdoors)",
-     "area": "Moore's Creek Linear Park, 434 N 7th St, Fort Pierce (Fort Pierce, outside Port St. Lucie)",
-     "why": "Visit St. Lucie lists a free, all-ages 5K run/walk hosted by Lincoln Park Main Street, followed by a toy giveaway and wellness fair at 434 N 8th St, 10 a.m.-3 p.m.",
-     "cost": "Free",
-     "hours": "Sat Dec 12, 2026: check-in 7:30 a.m., start 8:15 a.m. (Visit St. Lucie)",
-     "source": "https://visitstlucie.com/event/christmas-on-moores-creek/",
-     "checked": "2026-12-10"
+     "checked": "2026-12-17"
     },
     {
      "name": "Noche Buena at The Port District",
@@ -491,7 +471,17 @@
      "cost": "Free",
      "hours": "Fri Dec 18, 2026, 5-9 p.m. (City of Port St. Lucie)",
      "source": "https://www.cityofpsl.com/PSLinLights",
-     "checked": "2026-12-10"
+     "checked": "2026-12-17"
+    },
+    {
+     "name": "Voices of Valencia at PSLinLights (Botanical Gardens)",
+     "type": "Free evening live music (outdoors)",
+     "area": "Port St. Lucie Botanical Gardens, 2410 SE Westmoreland Blvd, Port St. Lucie 34952",
+     "why": "The City's PSLinLights page lists live music by Voices of Valencia at the Botanical Gardens, free with donations accepted. A gentle evening outing, not a fitness event.",
+     "cost": "Free; donations accepted",
+     "hours": "Sat Dec 19, 2026, 6-8 p.m. (City of Port St. Lucie)",
+     "source": "https://www.cityofpsl.com/PSLinLights",
+     "checked": "2026-12-17"
     },
     {
      "name": "City Fitness Parks Pass: outdoor season",
