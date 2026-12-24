@@ -29,7 +29,7 @@ export const fmtDate = (iso: string) => new Date(iso + "T12:00:00").toLocaleDate
 export const mapsUrl = (e: Entry) => "https://www.google.com/maps/search/?api=1&query=" + encodeURIComponent(e.area.replace(/\s*\(.*\)\s*$/, "") + (/port st\. lucie|fort pierce/i.test(e.area) ? "" : ", Port St. Lucie, FL"));
 export const salonLink = (e: Entry) => (e.source.startsWith("https://gsalonspapsl.com") ? SALON_URL : e.source);
 
-// "Right now in PSL": only dates seen on an official page (checked 2026-12-17).
+// "Right now in PSL": only dates seen on an official page (checked 2026-12-24).
 export const NOW = [
   { date: "Through Thu Dec 31", title: "PSLinLights walk-through (free)", where: "The Port District, dusk to 9 p.m.", href: "https://www.cityofpsl.com/PSLinLights" },
   { date: "Fri Jan 1", title: "New Year's Day ranger hike", where: "Fort Pierce Inlet State Park, 10 a.m.-noon", href: "https://visitstlucie.com/event/state-park-new-years-day-hike/" },
