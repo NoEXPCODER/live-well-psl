@@ -15,12 +15,12 @@ export default function Home() {
   return (
     <>
       {LD.map((d, i) => <JsonLd key={i} data={d} />)}
-      <h1 className="home-h1">Healthy living in Port St. Lucie: checked lists for Nov–Dec 2026</h1>
+      <h1 className="home-h1">Healthy living in Port St. Lucie: checked lists for winter 2026–27</h1>
       <a className="arch" href={`/lists/${feat.slug}`}>
         <div className="arch-in">
           <span className="pill">Featured list</span>
-          <h2>Holiday Lights &amp; Walks</h2>
-          <p>{feat.entries.length} places and events for a healthy holiday season, Nov to Dec 2026.</p>
+          <h2>Holiday Lights, Walks &amp; 5Ks</h2>
+          <p>{feat.entries.length} places and events for the holidays and New Year, Dec 2026 to Jan 2027.</p>
           <span className="go" aria-hidden>→</span>
         </div>
       </a>
