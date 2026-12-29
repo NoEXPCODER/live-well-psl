@@ -13,7 +13,7 @@ const ORDER = ["healthy-holiday-season-2026","parks-trails-outdoor-workouts","fa
 export const ORDERED = ORDER.map((s) => LISTS.find((l) => l.slug === s)!);
 
 export const TEASERS: Record<string, string> = {
-  "healthy-holiday-season-2026": "Free holiday lights through Dec 31, a New Year's Day hike and two Jan 16 races.",
+  "healthy-holiday-season-2026": "New Year events, two Jan 16 races, an MLK march and a Jan 23 garden bazaar.",
   "parks-trails-outdoor-workouts": "Trails and boardwalks with an official page, hours and fees.",
   "farmers-markets-fresh-local-food": "Where to buy fresh, local food, side by side.",
   "free-low-cost-fitness-classes": "City passes, park loops and a weekly group run.",
@@ -29,16 +29,19 @@ export const fmtDate = (iso: string) => new Date(iso + "T12:00:00").toLocaleDate
 export const mapsUrl = (e: Entry) => "https://www.google.com/maps/search/?api=1&query=" + encodeURIComponent(e.area.replace(/\s*\(.*\)\s*$/, "") + (/port st\. lucie|fort pierce/i.test(e.area) ? "" : ", Port St. Lucie, FL"));
 export const salonLink = (e: Entry) => (e.source.startsWith("https://gsalonspapsl.com") ? SALON_URL : e.source);
 
-// "Right now in PSL": only dates seen on an official page (checked 2026-12-24).
+// "Right now in PSL": only dates seen on an official page (checked 2026-12-29).
 export const NOW = [
   { date: "Through Thu Dec 31", title: "PSLinLights walk-through (free)", where: "The Port District, dusk to 9 p.m.", href: "https://www.cityofpsl.com/PSLinLights" },
+  { date: "Thu Dec 31", title: "Tradition's New Year Celebration", where: "Tradition Square, 5-9 p.m.", href: "https://visitstlucie.com/event/traditions-new-year-celebration/" },
   { date: "Fri Jan 1", title: "New Year's Day ranger hike", where: "Fort Pierce Inlet State Park, 10 a.m.-noon", href: "https://visitstlucie.com/event/state-park-new-years-day-hike/" },
-  { date: "Sat Jan 16", title: "Calvary Stampede 5K/10K", where: "Tradition Square, 7:30 a.m.", href: "https://runsignup.com/Race/FL/PortSaintLucie/TheCalvaryStampede5K" },
-  { date: "Sat Jan 16", title: "Full Send 5K", where: "MIDFLORIDA Event Center, 7 a.m.", href: "https://runsignup.com/Race/FL/PortSaintLucie/FullSend5kPresentedBySappSEliteRunClub" },
+  { date: "Sat Jan 16", title: "Calvary Stampede and Full Send 5Ks", where: "Tradition Square 7:30 a.m.; Event Center 7 a.m.", href: "/lists/healthy-holiday-season-2026" },
+  { date: "Sun Jan 17", title: "MLK Celebration and march (free)", where: "Winterlakes Park, 2-5 p.m.", href: "https://www.cityofpsl.com/Events-folder/Special-Events/Martin-Luther-King-Jr.-Celebration" },
+  { date: "Sat Jan 23", title: "Botanical Bazaar (free)", where: "PSL Botanical Gardens, 9 a.m.-4 p.m.", href: "https://www.pslbg.org/" },
 ];
-export const NOW_CHECKED = "2026-12-24";
+export const NOW_CHECKED = "2026-12-29";
 
 export const CHANGELOG = [
+  { date: "2026-12-29", text: "Weekly re-check: opened the source pages for every entry. Added: Tradition's New Year Celebration (Dec 31), the city's Martin Luther King, Jr. Celebration (Jan 17) and the Botanical Bazaar (Jan 23). Fixed: 3Natives St. Lucie West now closes at 7 p.m. Monday to Saturday and 6 p.m. Sunday; the MIDFLORIDA fitness center is closed on City holidays (we had listed holiday hours); Savannas Preserve now notes the trail limits at its main entrance; the Fleet Feet run is now its Monday Run Club at 6:30 p.m.; removed a celiac call-ahead note we could not find on Berry Forkin' Good's pages; vegan, gluten-free and yoga class wording now matches what the sites show. Nothing was removed from the lists." },
   { date: "2026-12-24", text: "Weekly re-check. Removed: Noche Buena (Dec 18) and Voices of Valencia (Dec 19), whose dates have passed. Added: a ranger-led New Year's Day hike at Fort Pierce Inlet State Park (Jan 1) and two Jan 16 races with sign-up open on RunSignup, the Calvary Stampede 5K/10K and the Full Send 5K. Updated market dates to Dec 27 through Jan 10. Re-read and matched: the City PSLinLights page (ends Dec 31), the Fort Pierce market site, the City Fitness Parks Pass page and the Botanical Gardens site. The Port St. Lucie Green Market is still not listed because its own site and the tourism calendar disagree on the day." },
   { date: "2026-12-17", text: "Weekly re-check. Removed: EngagePSL at the Botanical Gardens (Dec 11) and the Christmas on Moore's Creek 5K in Fort Pierce (Dec 12, Visit St. Lucie now says the event has passed). Added: free live music by Voices of Valencia at the Botanical Gardens, Sat Dec 19, 6-8 p.m. (City PSLinLights page). Re-read and matched: the City PSLinLights page (free walk-throughs to Dec 31, dusk to 9 p.m.; Noche Buena Dec 18, 5-9 p.m., free), the Fort Pierce market site (Saturdays 8-1; Visit St. Lucie shows 8-noon on Dec 19 and 26), the Tradition Square Sunday market (Dec 20 and 27, 9-2), the Botanical Gardens site (hours and suggested donations) and Down to Earth Yoga's live schedule. Market note: Visit St. Lucie lists a Port St. Lucie Green Market at the MIDFLORIDA Event Center on Sundays Dec 20 and 27, 9-2, but the market's own site says Saturdays 9-2 at Sidonia Street, so we still do not list it. The Fitness Parks Pass page was not re-read; fitness-center prices on the City page still match. Savannas Preserve, Oxbow and Fleet Feet could not be read and keep earlier dates." },
   { date: "2026-12-10", text: "Weekly re-check. Removed: Festival of Lights (Dec 5 has passed). Added: a free 5K run/walk in Fort Pierce (Dec 12) and Noche Buena at The Port District (Dec 18). New details: hours for We Be Healthy, The Sanctuary Spa and Natural Spa & Massage, massage prices for Natural Spa & Massage, and December dates for the Tradition market. Re-read and matched: seven city parks, the Fitness Parks Pass, both 3Natives stores, Field of Greens, Berry Forkin' Good and the Fort Pierce market. Not added: a Port St. Lucie Green Market on Dec 13, because its two listings show different hours. Not readable this week: Savannas Preserve, Oxbow and Fleet Feet, so they keep earlier dates." },
