@@ -279,7 +279,7 @@
     },
     {
      "q": "Are there vegan options?",
-     "a": "Field of Greens' menu tags some items as vegan, including a falafel wrap, and We Be Healthy's website lists vegan among its categories without labeling individual dishes. Ask each restaurant about ingredients and preparation."
+     "a": "Field of Greens' menu tags some items as vegan, including a falafel wrap. We Be Healthy's online menu does not label vegan dishes, so ask the shop. Ask each restaurant about ingredients and preparation."
     },
     {
      "q": "Where can I eat gluten-free in Port St. Lucie?",
@@ -345,7 +345,7 @@
      "name": "We Be Healthy",
      "type": "Poke bowl, juice and smoothie shop",
      "area": "6642 S Federal Hwy, Port St. Lucie 34952 (south PSL)",
-     "why": "Site says it serves poke bowls, handcrafted juices and smoothies, and lists gluten-free and vegan among its categories. The online menu we read does not label individual dishes.",
+     "why": "Site says it serves poke bowls, handcrafted juices and smoothies. The online menu we read does not label dishes as gluten-free or vegan, so ask the shop.",
      "cost": "See ordering page for prices",
      "hours": "Mon-Fri 8 a.m.-6 p.m.; closed Sat and Sun (shop's contact page)",
      "source": "https://webehealthyfl.com/contact.php",
@@ -365,7 +365,7 @@
     },
     {
      "q": "Where can I get a massage in Port St. Lucie?",
-     "a": "The Sanctuary Spa (St. Lucie West) and Natural Spa & Massage (Tradition area) both list massage. Our salon (listed once, below) offers nail services only."
+     "a": "The Sanctuary Spa (St. Lucie West) and Natural Spa & Massage (Tradition area) both list massage. Our salon (listed once, below) lists nail services and eyebrow, lip and chin waxing, not massage appointments."
     },
     {
      "q": "What should I know before a spa day?",
@@ -411,7 +411,7 @@
      "name": "G Salon & Spa (our salon)",
      "type": "Nail salon, walk-ins welcome",
      "area": "466 SW Port St. Lucie Blvd #105, Port St. Lucie, FL 34953 (central PSL)",
-     "why": "Our salon, listed once. Nail services only (manicure, pedicure, Gel-X, dip, acrylic, nail art); walk-ins welcome.",
+     "why": "Our salon, listed once. Nail services (manicure, pedicure, Gel-X, dip, acrylic, nail art) plus eyebrow, lip and chin waxing; walk-ins welcome.",
      "cost": "$ (Classic Pedicure from $35, our price list)",
      "hours": "Tue–Sat 9:30 a.m.–7 p.m., Sun 11 a.m.–5 p.m., closed Mon (our site)",
      "source": "https://gsalonspapsl.com",
