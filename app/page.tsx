@@ -19,8 +19,8 @@ export default function Home() {
       <a className="arch" href={`/lists/${feat.slug}`}>
         <div className="arch-in">
           <span className="pill">Featured list</span>
-          <h2>Holiday Lights, Walks &amp; 5Ks</h2>
-          <p>{feat.entries.length} places and events for the holidays and New Year, Dec 2026 to Jan 2027.</p>
+          <h2>January 5Ks, Walks &amp; Events</h2>
+          <p>{feat.entries.length} races, events and classes for January 2027.</p>
           <span className="go" aria-hidden>→</span>
         </div>
       </a>

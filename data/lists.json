@@ -432,17 +432,9 @@
   },
   {
    "slug": "healthy-holiday-season-2026",
-   "title": "Holiday lights, walks and January 5Ks in Port St. Lucie (winter 2026-27)",
-   "intro": "By date: the city's free PSLinLights walk-through (Nov 27 to Dec 31, 2026), Tradition's New Year celebration (Thu Dec 31, 2026), a ranger-led New Year's Day hike in nearby Fort Pierce (Jan 1, 2027), two 5K races (Jan 16), the city's Martin Luther King, Jr. Celebration (Jan 17) and a plant sale and artisan market at the Botanical Gardens (Jan 23). Dates come from official city, tourism, organizer and race registration pages re-read on 2026-12-29; times and prices can change.",
+   "title": "January 5Ks, walks and events in Port St. Lucie (winter 2026-27)",
+   "intro": "By date: two 5K races (Jan 16), the city's Martin Luther King, Jr. Celebration with a community march (Jan 17) and a plant sale and artisan market at the Botanical Gardens (Jan 23), plus the city's outdoor fitness season (November through April). Dates come from official city, organizer and race registration pages re-read on 2026-12-29; times and prices can change.",
    "faq": [
-    {
-     "q": "Is there a free holiday-lights walk in Port St. Lucie?",
-     "a": "For the 2026 season, the City's PSLinLights page lists a free walk-through at The Port District (2454 SE Westmoreland Blvd.) and a free Winter Wonderland at the Community Center (2195 SE Airoso Blvd.), both Nov. 27 to Dec. 31, 2026, dusk to 9 p.m. Train rides for kids and parents at The Port District are $5 per the city."
-    },
-    {
-     "q": "Are there sensory-friendly times?",
-     "a": "For the 2026 season (through Dec. 31, 2026), the City lists a sensory-friendly period at the Community Center's Winter Wonderland from 5 to 6 p.m. with music off; the page gives no specific dates for it. The Port District's sensory-friendly lights days (Dec. 3-4) have ended."
-    },
     {
      "q": "Are there outdoor fitness classes in the cooler months?",
      "a": "The City of Port St. Lucie says its outdoor Fitness Parks Pass classes (yoga in the parks, tai chi, Zumba and boot camps) run November through April, $25 for 5 classes or $50 for 12 plus tax. The page does not list outdoor class times or locations; call 772-204-7101."
@@ -453,36 +445,6 @@
     }
    ],
    "entries": [
-    {
-     "name": "PSLinLights at The Port District",
-     "type": "Free holiday-lights walk-through (outdoors)",
-     "area": "The Port District, 2454 SE Westmoreland Blvd, Port St. Lucie 34952",
-     "why": "City page lists a free walk-through display; the city also lists a second walk-through, Winter Wonderland, at the Community Center, 2195 SE Airoso Blvd. A gentle evening walk, not a fitness event. Winter Wonderland has a sensory-friendly period, 5-6 p.m. with music off (the page lists no dates for it), per the city.",
-     "cost": "Free admission; Pioneer Express train ride $5 for kids and parents",
-     "hours": "Nov 27 to Dec 31, 2026, dusk to 9 p.m. (City of Port St. Lucie)",
-     "source": "https://www.cityofpsl.com/PSLinLights",
-     "checked": "2026-12-29"
-    },
-    {
-     "name": "Tradition's New Year Celebration",
-     "type": "New Year's Eve event (outdoors)",
-     "area": "Tradition Square, SW Tradition Square, Port St. Lucie 34987",
-     "why": "Visit St. Lucie lists live music, food trucks and fireworks. A community night out, not a fitness event.",
-     "cost": "Price not stated on the event page",
-     "hours": "Thu Dec 31, 2026, 5-9 p.m.; fireworks at 9 p.m. (Visit St. Lucie)",
-     "source": "https://visitstlucie.com/event/traditions-new-year-celebration/",
-     "checked": "2026-12-29"
-    },
-    {
-     "name": "State Park New Year's Day Hike (Fort Pierce Inlet)",
-     "type": "Ranger-led hike (about 1.5 miles)",
-     "area": "Fort Pierce Inlet State Park, 905 Shorewinds Drive, Fort Pierce 34949 (outside Port St. Lucie)",
-     "why": "Visit St. Lucie lists a park ranger leading a 1.5-mile hike through coastal hammock and dune habitats; it says to bring water and dress for the weather.",
-     "cost": "Park entry fee and reservations not stated on the event page; call 772-519-6312",
-     "hours": "Fri Jan 1, 2027, 10 a.m.-noon; starts in the north parking lot (Visit St. Lucie)",
-     "source": "https://visitstlucie.com/event/state-park-new-years-day-hike/",
-     "checked": "2026-12-29"
-    },
     {
      "name": "Calvary Stampede 5K/10K",
      "type": "Road race (5K and 10K, kids' fun run)",
@@ -534,7 +496,7 @@
      "checked": "2026-12-29"
     }
    ],
-   "short": "Holiday lights, walks and January 5Ks"
+   "short": "January 5Ks, walks and events"
   }
  ]
 }
